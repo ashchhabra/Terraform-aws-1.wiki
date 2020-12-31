@@ -7,7 +7,7 @@ https://learn.hashicorp.com/collections/terraform/aws-get-started this is the ba
 ## Prerequisites: A little knowledge of AWS would be great.
 
 * Download Terraform for Windows/Mac/Linux
-  https://www.terraform.io/downloads.html
+  [Terraform Downloads](https://www.terraform.io/downloads.html)
 * Install Terraform
   After downloading terraform, you will have to set its path in your system environment variables.
   To check if terraform is installed properly
